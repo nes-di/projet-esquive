@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #111827;
+  color: #f9fafb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+main {
+  width: min(100%, 900px);
+  text-align: center;
+}
+
+h1 {
+  color: #f97316;
+}
+
+#game canvas {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto;
+}
